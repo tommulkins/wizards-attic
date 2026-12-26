@@ -6,6 +6,10 @@
 
 A dark UI theme plugin for the **Google Antigravity App** inspired by classic 1980s fantasy twilight art—pairing cool slate-indigo stone shadows and moonlit cobalt accents with a warm golden lantern aura and painterly Gothic garret wallpapers.
 
+<p align="center">
+  <img src="assets/preview-home.jpg" alt="Wizard's Attic theme Home view in Google Antigravity" width="100%" />
+</p>
+
 ## What's Included
 
 - **Dark UI Palette** — Deep obsidian/slate surfaces (`#0a0a0a`, `#121212`) with warm parchment foreground text (`#e8e6e1`), candlelit gold primary accents (`#d9b56c`), and moonlit cobalt inline code (`#9ebbd8`), including tuned Strong Contrast overrides.
