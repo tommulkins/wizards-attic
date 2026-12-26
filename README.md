@@ -43,6 +43,10 @@ git clone https://github.com/tommulkins/wizards-attic.git ~/.gemini/config/plugi
 3. Open **New chat** (Home) or any conversation to see the wallpapers in action.
 4. You can switch themes or revert to `Default` anytime under **Settings > Appearance > Preset**.
 
+## More Antigravity Plugins
+
+- **[Session Analyzer](https://github.com/tommulkins/antigravity-plugin-session-analyzer)** — A read-only Antigravity MCP App plugin for per-session forensics and perpetual improvement: inspect tool failures, verification gaps, and cache resets, and turn findings into rules, lint gates, and tests.
+
 ## License
 
 [MIT](LICENSE)
