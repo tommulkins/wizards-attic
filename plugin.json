@@ -1,0 +1,18 @@
+{
+  "name": "wizards-attic",
+  "displayName": "Wizard's Attic",
+  "version": "1.0.0",
+  "description": "Classic 1980s fantasy twilight wizard's attic theme with cool slate-indigo stone shadows, moonlit cobalt accents, warm golden light aura, and painterly Gothic garret wallpapers.",
+  "author": {
+    "name": "Tom Mulkins",
+    "url": "https://github.com/tommulkins"
+  },
+  "homepage": "https://github.com/tommulkins/wizards-attic",
+  "repository": "https://github.com/tommulkins/wizards-attic",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show me how to apply the Wizard's Attic theme in Antigravity",
+    "Adjust the Wizard's Attic chat wallpaper opacity or contrast",
+    "Create a paired light mode variant inspired by Wizard's Attic"
+  ]
+}

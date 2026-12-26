@@ -1,0 +1,57 @@
+{
+  "id": "wizards-attic",
+  "label": "Wizard's Attic",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0a0a0a",
+    "foreground": "#e8e6e1",
+    "primary": "#d9b56c",
+    "primaryForeground": "#0a0a0a",
+    "codeForeground": "#9ebbd8",
+    "sidebar": "#060606",
+    "card": "#121212",
+    "homeGlow": "#d9b56c1c",
+    "border": "#b4b4b422",
+    "cardBorder": "#c0c0c028",
+    "link": "#e2be76",
+    "success": "#78b896",
+    "warning": "#dfb05c",
+    "error": "#d87a7a",
+    "sidebarStrong": "#040404",
+    "cardStrong": "#0e0e0e",
+    "borderStrong": "#cccccc42",
+    "cardBorderStrong": "#d9b56c44"
+  },
+  "syntax": {
+    "comment": "#8492a2",
+    "punctuation": "#a3aeb8",
+    "property": "#d2bc90",
+    "deleted": "#d87a7a",
+    "inserted": "#78b896",
+    "tag": "#d89680",
+    "constant": "#dfb86c",
+    "number": "#dc9f6e",
+    "string": "#94c2a2",
+    "attrName": "#d6b478",
+    "builtin": "#8eb4dc",
+    "operator": "#aeb6c0",
+    "variable": "#e8e6e1",
+    "attrValue": "#94c2a2",
+    "keyword": "#9bb8de",
+    "function": "#e8ca86",
+    "className": "#86bfc8",
+    "regex": "#d6a2a0"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-attic.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-attic.svg",
+      "rendering": "auto",
+      "opacity": 0.90
+    }
+  }
+}
