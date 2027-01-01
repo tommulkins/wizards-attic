@@ -197,7 +197,7 @@
   <polygon class="ray-pulse-a" points="118,96 224,142 500,360 350,388" fill="url(#rayShimmer)" opacity="0.72"/>
   <polygon class="ray-pulse-b" points="222,74 264,98 525,310 420,330" fill="url(#rayShimmer)" opacity="0.54"/>
 </g>
-<g transform="translate(1156.0 488.5)">
+<g transform="translate(1164.0 488.5)">
   <circle class="astro-aura" r="127.0" fill="url(#astroGlow)" opacity="0.62"/>
   <circle class="astro-aura2" r="67.6" fill="url(#astroCoreAura)" opacity="0.51"/>
   <circle class="astro-aura2" r="53.0" fill="none" stroke="#f0c872" stroke-width="1.0" opacity="0.42"/>
